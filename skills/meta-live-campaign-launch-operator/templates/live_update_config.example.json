@@ -1,0 +1,56 @@
+{
+  "api_version": "v20.0",
+  "ad_account_id": "act_1234567890",
+  "campaign_id": "120000000000000000",
+  "output_dir": "/home/ubuntu/meta_live_update_outputs",
+  "token_source": {
+    "env": "META_ACCESS_TOKEN",
+    "file": ""
+  },
+  "change": {
+    "intent": "LIVE_UPDATE_APPROVED_BY_USER or PAUSED_DRAFT_ONLY",
+    "user_approval_note": "Paste the user's exact approval phrase or leave blank if no activation approval exists."
+  },
+  "existing_objects": {
+    "existing_adset_id": "120000000000000001",
+    "existing_ad_id": "120000000000000002",
+    "existing_creative_id": "120000000000000003"
+  },
+  "created_objects": {
+    "new_video_id": "",
+    "new_adset_id": "",
+    "new_creative_id": "",
+    "new_ad_id": ""
+  },
+  "identity": {
+    "page_id": "1234567890",
+    "instagram_actor_id": "1234567890"
+  },
+  "conversion": {
+    "pixel_id": "1234567890",
+    "custom_event_type": "PURCHASE",
+    "optimization_goal": "OFFSITE_CONVERSIONS",
+    "billing_event": "IMPRESSIONS"
+  },
+  "creative": {
+    "video_path": "/home/ubuntu/upload/new_video.mov",
+    "thumbnail_path": "/home/ubuntu/meta_live_update_outputs/new_video_thumbnail.jpg",
+    "destination_url": "https://example.com/offer?fpr=affiliate",
+    "headline": "3 Day Challenge: 14-16 May: Lead generation workshop",
+    "primary_text": "Replace with the approved primary text.",
+    "description": "Replace with the approved description or leave blank.",
+    "cta_type": "SIGN_UP"
+  },
+  "new_adset": {
+    "name": "Cold_BroadSA_BusinessOwners_ServiceProviders_Purchase_VID02",
+    "daily_budget_minor_units": "100000",
+    "end_time": "2026-05-14T23:59:00+0200",
+    "status_if_approved": "ACTIVE",
+    "mirror_existing_adset": true
+  },
+  "naming": {
+    "updated_existing_creative_name": "VID01_Affiliate_Updated_Creative",
+    "new_creative_name": "VID02_Affiliate_Creative",
+    "new_ad_name": "VID02_Affiliate"
+  }
+}
