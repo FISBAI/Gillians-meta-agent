@@ -9,3 +9,12 @@ __pycache__/
 *.pyc
 node_modules/
 .cache/
+
+# Runtime/private files
+secrets.conf
+config/accounts.json
+data/
+logs/
+reports/
+*.sqlite
+*.sqlite-*

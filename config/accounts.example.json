@@ -1,0 +1,20 @@
+{
+  "accounts": [
+    {
+      "memory_key": "b2b",
+      "business_name": "Van Studios",
+      "funnel": "B2B",
+      "meta_ad_account_id": "act_REPLACE_WITH_VAN_STUDIOS_AD_ACCOUNT_ID",
+      "primary_goal": "qualified booked calls and paid B2B challenge ticket purchases",
+      "notes": "Primary business account. Keep separate from Funnel Junkies B2C memory."
+    },
+    {
+      "memory_key": "b2c",
+      "business_name": "Funnel Junkies",
+      "funnel": "B2C",
+      "meta_ad_account_id": "act_REPLACE_WITH_FUNNEL_JUNKIES_AD_ACCOUNT_ID",
+      "primary_goal": "qualified beginner leads, community growth, webinar registrations, and B2C ticket sales",
+      "notes": "Consumer/community account. Keep separate from Van Studios B2B memory."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "default_currency": "ZAR",
+  "learning_window_days": 7,
+  "minimum_spend_for_judgement": 250,
+  "minimum_clicks_for_hook_judgement": 50,
+  "minimum_results_for_conversion_judgement": 3,
+  "priority_metrics": [
+    "cost_per_purchase",
+    "purchase_count",
+    "cost_per_lead",
+    "qualified_lead_rate",
+    "booked_call_rate",
+    "ctr",
+    "outbound_ctr",
+    "cpc",
+    "cpm",
+    "frequency"
+  ],
+  "fatigue_rules": {
+    "frequency_warning": 2.5,
+    "frequency_critical": 4.0,
+    "ctr_drop_warning_percent": 25
+  },
+  "memory_policy": "Keep B2B and B2C learnings separate. Shared principles may be stored only as global rules, never as account-specific performance facts."
+}
